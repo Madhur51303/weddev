@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+
+        }
+        body{
+            height: 90vh;
+            width: 90vw;
+        }
+        a{
+            text-decoration: none;
+
+        }
+        .container{
+            max-width: 85vw;
+            padding:2rem 1rem;
+            margin: 0 auto;
+
+        }
+       .header_container{
+        text-align: center;
+        margin-bottom: 2.9rem;
+       }
+       .header_title{
+        margin-bottom: 2rem;
+        font-size: 1.5em;
+        line-height:2rem ;
+        font-weight:20000 ;
+       }
+       .header_desc{
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+        font-weight: 500;
+        max-width: 568px;
+       }
+       .main_container{
+        margin-left: auto;
+        margin-right: auto;
+        height: 100vh;
+        width: 100vw;
+        background-color: aliceblue;
+        gap: 1.5rem;
+         column-gap: 5px;
+         row-gap: 5px;
+        display: grid;
+        grid-template-columns:repeat(4,1fr) ;
+        /* grid-template-rows:repeat(2,1fr) ; */
+       }
+       @media(min-width:650px){
+        .main_container{
+        grid-template-columns: repeat(2,1fr);
+       }
+       }
+        @media(min-width:1050px){
+        .main_container{
+        grid-template-columns: repeat(3,1fr);
+       }
+       }
+        @media(min-width:1340px){
+        .main_container{
+        grid-template-columns: repeat(4,1fr);
+       }
+       }
+       .card_container{
+        border: 1px solid black;
+        border-top-left-radius: 2px;
+        border-top-right-radius:2px ;
+        overflow: hidden;
+        display:flex;
+        flex-direction: column;
+        overflow: hidden;
+        height:px;
+        width: px;
+    }
+    .card_image_container{
+        position: relative;
+        overflow: hidden;
+        height: 16rem;
+    }
+    @media(min-width:768px){
+        .card_image_container{
+
+        }
+    }
+    .card_image{
+        object-fit: cover;
+        object-position: center;
+        position: absolute;
+        height:100%;
+        width:100%
+    }
+    .card_title_container{
+        display: flex;
+        flex-direction: column;
+        margin: 5px;
+        padding: 10px;
+        
+    }
+    h4{
+        font-weight:1000;
+        line-height:1.5rem;
+        margin-bottom: 3px;
+            
+        }
+    h4:hover {
+        color: rgb(91, 91, 239);
+    }
+    p{
+        margin-left: auto;
+        margin-right: auto;
+        /* text-align: center; */
+        font-weight: 500;
+        max-width: 568px;
+
+    }
+
+    .card_container:hover .card_image{
+        transform: scale(1.1);
+        transition-duration: 2000ms;
+    }
+    .card_footer_container{
+        display: flex;
+        justify-content: space-between;
+        padding:5px;
+    }
+       .author_container{
+        display:flex;
+        flex-direction: row;
+        align-items: center;
+        gap:1rem
+       }
+       .avatar{
+        height: 2.5rem;
+        width:2.5rem;
+       overflow: hidden;
+       border: 1px solid rgb(149, 142, 142);
+       border-radius: 50%;
+     }
+     .info{
+        display: flex;
+        flex-direction: column;
+     }
+     .card_tag_container{
+        font-size:1rem;
+        border-radius: 1rem;
+        line-height: 1.3rem;
+        color: grey;
+     }
+    </style>
+</head>
+<body class="body_container">
+    <div class="container">
+        <header class="header_container">
+            <h1 class="header_title"> CodeHelp Blogs</h1>
+            <p class="header_desc">
+                utlize the space to incorporate a captivating subheading crafted by ChatGPT,
+                adding depth and intrigue to your blog.
+            </p>
+        </header>
+        <main class="main_container">
+            <div class="card_container">
+                <a href="#" class ="card_image_container">
+                    <img src="gadget.webp"class="card_image" alt="">
+                 </a>
+                 <div class="card_title_container">
+                    <h4>New Gadgets Released</h4>
+                    <p>check out the latest teh Gadgets hitting the market from smartphone to smatrtwatches</p>
+                 </div>
+                 <div class="card_footer_container">
+                    <div class="author_container">
+                        <div class="avatar">
+                        <img src="image.png" 
+                        class="img2"
+                        alt="">
+                        </div>
+                        <div class="info">
+                        <span>John Doe</span>
+                        <span> sept19,2021</span>
+                        </div>
+                    </div>
+                    <div class="card_tag_container">
+                        <span><button>Technology</button></span>
+                    </div>
+                 </div>
+            </div>
+            <div class="card_container">
+                <a href="#" class ="card_image_container">
+                    <img src="gadget.webp"class="card_image" alt="">
+                 </a>
+                 <div class="card_title_container">
+                    <h4>New Gadgets Released</h4>
+                    <p>check out the latest teh Gadgets hitting the market from smartphone to smatrtwatches</p>
+                 </div>
+                 <div class="card_footer_container">
+                    <div class="author_container">
+                        <div class="avatar">
+                        <img src="image.png" 
+                        class="img2"
+                        alt="">
+                        </div>
+                        <div class="info">
+                        <span>John Doe</span>
+                        <span> sept19,2021</span>
+                        </div>
+                    </div>
+                    <div class="card_tag_container">
+                        <span><button>Technology</button></span>
+                    </div>
+                 </div>
+            </div>
+            <div class="card_container">
+                <a href="#" class ="card_image_container">
+                    <img src="gadget.webp"class="card_image" alt="">
+                 </a>
+                 <div class="card_title_container">
+                    <h4>New Gadgets Released</h4>
+                    <p>check out the latest teh Gadgets hitting the market from smartphone to smatrtwatches</p>
+                 </div>
+                 <div class="card_footer_container">
+                    <div class="author_container">
+                        <div class="avatar">
+                        <img src="image.png" 
+                        class="img2"
+                        alt="">
+                        </div>
+                        <div class="info">
+                        <span>John Doe</span>
+                        <span> sept19,2021</span>
+                        </div>
+                    </div>
+                    <div class="card_tag_container">
+                        <span><button>Technology</button></span>
+                    </div>
+                 </div>
+            </div>
+            <div class="card_container">
+                <a href="#" class ="card_image_container">
+                    <img src="gadget.webp"class="card_image" alt="">
+                 </a>
+                 <div class="card_title_container">
+                    <h4>New Gadgets Released</h4>
+                    <p>check out the latest teh Gadgets hitting the market from smartphone to smatrtwatches</p>
+                 </div>
+                 <div class="card_footer_container">
+                    <div class="author_container">
+                        <div class="avatar">
+                        <img src="image.png" 
+                        class="img2"
+                        alt="">
+                        </div>
+                        <div class="info">
+                        <span>John Doe</span>
+                        <span> sept19,2021</span>
+                        </div>
+                    </div>
+                    <div class="card_tag_container">
+                        <span><button>Technology</button></span>
+                    </div>
+                 </div>
+            </div>
+            <div class="card_container">
+                <a href="#" class ="card_image_container">
+                    <img src="gadget.webp"class="card_image" alt="">
+                 </a>
+                 <div class="card_title_container">
+                    <h4>New Gadgets Released</h4>
+                    <p>check out the latest teh Gadgets hitting the market from smartphone to smatrtwatches</p>
+                 </div>
+                 <div class="card_footer_container">
+                    <div class="author_container">
+                        <div class="avatar">
+                        <img src="image.png" 
+                        class="img2"
+                        alt="">
+                        </div>
+                        <div class="info">
+                        <span>John Doe</span>
+                        <span> sept19,2021</span>
+                        </div>
+                    </div>
+                    <div class="card_tag_container">
+                        <span><button>Technology</button></span>
+                    </div>
+                 </div>
+            </div>
+            <div class="card_container">
+                <a href="#" class ="card_image_container">
+                    <img src="gadget.webp"class="card_image" alt="">
+                 </a>
+                 <div class="card_title_container">
+                    <h4>New Gadgets Released</h4>
+                    <p>check out the latest teh Gadgets hitting the market from smartphone to smatrtwatches</p>
+                 </div>
+                 <div class="card_footer_container">
+                    <div class="author_container">
+                        <div class="avatar">
+                        <img src="image.png" 
+                        class="img2"
+                        alt="">
+                        </div>
+                        <div class="info">
+                        <span>John Doe</span>
+                        <span> sept19,2021</span>
+                        </div>
+                    </div>
+                    <div class="card_tag_container">
+                        <span><button>Technology</button></span>
+                    </div>
+                 </div>
+            </div>
+            <div class="card_container">
+                <a href="#" class ="card_image_container">
+                    <img src="gadget.webp"class="card_image" alt="">
+                 </a>
+                 <div class="card_title_container">
+                    <h4>New Gadgets Released</h4>
+                    <p>check out the latest teh Gadgets hitting the market from smartphone to smatrtwatches</p>
+                 </div>
+                 <div class="card_footer_container">
+                    <div class="author_container">
+                        <div class="avatar">
+                        <img src="image.png" 
+                        class="img2"
+                        alt="">
+                        </div>
+                        <div class="info">
+                        <span>John Doe</span>
+                        <span> sept19,2021</span>
+                        </div>
+                    </div>
+                    <div class="card_tag_container">
+                        <span><button>Technology</button></span>
+                    </div>
+                 </div>
+            </div>
+            <div class="card_container">
+                <a href="#" class ="card_image_container">
+                    <img src="gadget.webp"class="card_image" alt="">
+                 </a>
+                 <div class="card_title_container">
+                    <h4>New Gadgets Released</h4>
+                    <p>check out the latest teh Gadgets hitting the market from smartphone to smatrtwatches</p>
+                 </div>
+                 <div class="card_footer_container">
+                    <div class="author_container">
+                        <div class="avatar">
+                        <img src="image.png" 
+                        class="img2"
+                        alt="">
+                        </div>
+                        <div class="info">
+                        <span>John Doe</span>
+                        <span> sept19,2021</span>
+                        </div>
+                    </div>
+                    <div class="card_tag_container">
+                        <span><button>Technology</button></span>
+                    </div>
+                 </div>
+            </div>
+         </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CARD</title>
+    <style>
+        le>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            height: 100vh;
+            width:100vw;
+            background: #EEAECA;
+            background: radial-gradient(circle,rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+        .card{
+            height: 600px;
+            width:400px;
+            background-color: aliceblue;
+            border:1px solid black;
+            border-radius:15px ;
+            gap:10px;
+            overflow-wrap: normal;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            
+        }
+        .card img{
+            width:400px;
+            /* height:200px */
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+        }
+        .card h2{
+            text-align: center ;
+        }
+        .card p{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 10px 30px  0px 30px;
+            text-align: center;
+        }
+        #b1{
+            width:80%;
+            height: 9%;
+            background: #020024;
+            background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 8, 116, 1) 64%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+            color: aliceblue;
+            padding: 10px;
+            margin:0px 40px ;
+            list-style: none;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23);
+        }
+        #b1:hover{
+            transition: all 5s
+
+        }
+        .icon{
+            width:80%;
+            height:10%;
+            margin-left: px;
+            gap: 20px;
+            display:flex ;
+            flex-direction:row;
+            justify-content: space-between;
+            border-radius:10px ;
+            align-items: center;
+            background: #EEAECA;
+            background: radial-gradient(circle,rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+
+        }
+        .icon img{
+            padding: 20px;
+            width: 60px;
+            height:
+        }
+        .leftbox{
+            width: fit-content;
+            display: flex;
+            gap:2px ;
+        }
+        .rightbox{
+            margin-right: 10px;
+        }
+        a{
+            text-decoration: none;
+        }
+     
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <img src="ai.webp" alt="">
+            <h2>Order Summary</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio labore, ratione hic quisquam ea rerum quae? Illum quae harum eos?</p>
+            <div class="icon">
+                <div class="leftBox">
+                <img src="music.webp" alt="">
+            </div>
+            <DIV id="textAmountBox">
+                <p>Amount</p>
+            <p>$99.9/year </p> 
+        </DIV>
+            <div class="rightbox">
+                <a href="#">change</a>
+                </div>
+            </div>
+            <button id="b1"> Proceed to payment</button>
+            <a href=""> Cancel order</a>
+        </div>
+    </div>
+    
+</body>
+</html>

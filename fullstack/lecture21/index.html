@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      .box{ 
+         height:500px;
+         width:400px;
+         background-color: aliceblue;
+         border: 3px solid black; }    
+         @media(min-width:300px)and (max-width: 400px
+           ) {
+           .box{
+            background-color: aqua;
+         } 
+        }
+        .container{
+            border: 2px soid black;
+            background-color: aliceblue;
+            display: flex;
+            flex-direction: row;
+            width: 450px;
+            height: 300px;
+        }
+        #boxleft{
+            background-color: aquamarine;
+            border:1px solid blue;
+            width: 47%;
+            margin: 3px;
+            padding: 2px;
+            display: flex;
+            flex-direction: row;
+
+        }
+        #boxright{
+            background-color: yellow;
+            border: 2px solid black;
+            width: 200px;
+            height: 200px;
+            margin: 2px;
+            padding: 3px;
+            display: flex;
+            flex-direction: row;
+
+        }
+        @media(max-width:600px){
+            .container{
+                flex-direction: column;
+            }
+
+        }
+</style>
+</head>
+<body>
+    <!-- media query -->
+                    <!-- `<div class="box">hello jee</div> -->
+    <div class="container">
+        <div id="boxleft">
+            <p>text1</p>
+            <p> text2</p>
+        </div>
+        <div id="boxright">
+            <img src="Sculpture.jpeg" alt="">
+        </div>
+    </div>
+</body>
+</html>
